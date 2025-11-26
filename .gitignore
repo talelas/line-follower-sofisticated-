@@ -1,0 +1,21 @@
+# STM32CubeIDE / Eclipse
+Debug/
+Release/
+.settings/
+.metadata/
+.lock
+*.elf
+*.bin
+*.hex
+*.map
+*.su
+*.list
+*.launch
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*~
